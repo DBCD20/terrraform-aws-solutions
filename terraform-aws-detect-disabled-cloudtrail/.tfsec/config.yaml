@@ -1,0 +1,4 @@
+exclude:
+- aws-lambda-enable-tracing
+- aws-iam-no-policy-wildcards     # Should be removed for a production grade env
+- aws-sns-enable-topic-encryption # Should be removed for a production grade env

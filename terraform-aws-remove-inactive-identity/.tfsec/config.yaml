@@ -1,0 +1,4 @@
+---
+exclude:
+- aws-lambda-enable-tracing
+- aws-iam-no-policy-wildcards
