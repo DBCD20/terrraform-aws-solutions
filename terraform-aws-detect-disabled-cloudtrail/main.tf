@@ -7,7 +7,7 @@ resource "aws_sns_topic" "alert_disabled_cloudtrail" {
 
 ## 2. Add an SNS Subscription
 # SNS Subscription to send alerts to an email address
-resource "aws_sns_topic_subscription" "email" {
+resource "aws_sns_topic_subscription" "alert_disabled_cloudtrail" {
   topic_arn = aws_sns_topic.alert_disabled_cloudtrail.arn
   protocol  = "email"
   endpoint  = var.sns_alert_email

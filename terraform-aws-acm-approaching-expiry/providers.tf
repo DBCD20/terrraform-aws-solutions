@@ -4,7 +4,7 @@ provider "aws" {
   default_tags {
     tags = merge({
       Terraform   = "true"
-      Description = "ACM Approaching Expiry Notifications"
+      Project = "ACM Approaching Expiry Notifications"
     }, var.default_tags)
   }
 }

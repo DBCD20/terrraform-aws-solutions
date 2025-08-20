@@ -1,4 +1,3 @@
-
 variable "sns_alert_email" {
   description = "The email address to receive alerts."
   type        = string

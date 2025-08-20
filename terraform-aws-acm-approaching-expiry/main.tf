@@ -1,4 +1,4 @@
-resource "aws_cloudwatch_event_rule" "this" {
+resource "aws_cloudwatch_event_rule" "acm_approaching_expiry" {
   name        = "capture-acm-near-expiry-events"
   description = "Capture all ACM near expiry events"
 
@@ -8,7 +8,7 @@ resource "aws_cloudwatch_event_rule" "this" {
   })
 }
 
-resource "aws_cloudwatch_event_target" "this" {
+resource "aws_cloudwatch_event_target" "acm_approaching_expiry" {
   rule = aws_cloudwatch_event_rule.this.name
   arn  = aws_sns_topic.acm_approaching_expiry.arn
 
@@ -70,7 +70,7 @@ resource "aws_iam_role" "acm_approaching_expiry" {
   })
 }
 
-resource "aws_iam_role_policy_attachment" "acm_approaching_expiry {
+resource "aws_iam_role_policy_attachment" "acm_approaching_expiry" {
   role       = aws_iam_role.acm_approaching_expiry.name
   policy_arn = aws_iam_policy.acm_approaching_expiry.arn
 }

@@ -28,7 +28,7 @@ init:
 	@terraform init -input=false
 	@echo "Terraform initialized successfully."
 
-check: assess
+check: .terraform .terraform.lock.hcl assess
 	@terraform validate
 	@echo "Terraform configuration is valid."
 
